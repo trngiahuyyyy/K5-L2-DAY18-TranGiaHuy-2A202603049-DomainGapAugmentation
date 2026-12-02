@@ -1,0 +1,88 @@
+{
+  "name": "thu8",
+  "seed": 0,
+  "config": {
+    "note": "Kết hợp bộ lọc synthetic sạch ban ngày không mưa (112 ảnh) với real=4, augmentation của thu4 và imgsz=640, freeze=0, 1200 bước.",
+    "real": 4,
+    "synth": {
+      "count": 112,
+      "night": 0,
+      "rain": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.4,
+      "scale": 0.5,
+      "translate": 0.1,
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 1200,
+    "imgsz": 640,
+    "freeze": 0
+  },
+  "train_images": {
+    "real": 120,
+    "synth": 112,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 245,
+  "labels": "a72a07bda6db",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 16,
+        "fp": 5,
+        "ap50": 52.6,
+        "recall": 48.5,
+        "precision": 76.2
+      },
+      "car": {
+        "support": 103,
+        "tp": 66,
+        "fp": 10,
+        "ap50": 72.8,
+        "recall": 64.1,
+        "precision": 86.8
+      },
+      "all": {
+        "support": 136,
+        "tp": 82,
+        "fp": 15,
+        "ap50": 62.7,
+        "recall": 60.3,
+        "precision": 84.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 4,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 84.6
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 4,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 92.3
+      }
+    }
+  }
+}

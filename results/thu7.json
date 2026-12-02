@@ -1,0 +1,87 @@
+{
+  "name": "thu7",
+  "seed": 0,
+  "config": {
+    "note": "Từ thu6, nâng imgsz lên 640 để phát hiện vật nhỏ ở xa tốt hơn, giảm freeze=0 để fine-tune toàn bộ backbone và train 1000 bước.",
+    "real": 3,
+    "synth": {
+      "count": 200,
+      "night": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.4,
+      "scale": 0.5,
+      "translate": 0.1,
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 1000,
+    "imgsz": 640,
+    "freeze": 0
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 209,
+  "labels": "a72a07bda6db",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 18,
+        "fp": 3,
+        "ap50": 69.0,
+        "recall": 54.5,
+        "precision": 85.7
+      },
+      "car": {
+        "support": 103,
+        "tp": 63,
+        "fp": 12,
+        "ap50": 67.9,
+        "recall": 61.2,
+        "precision": 84.0
+      },
+      "all": {
+        "support": 136,
+        "tp": 81,
+        "fp": 15,
+        "ap50": 68.5,
+        "recall": 59.6,
+        "precision": 84.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 98.7,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 99.2,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 45,
+        "fp": 2,
+        "ap50": 99.0,
+        "recall": 93.8,
+        "precision": 95.7
+      }
+    }
+  }
+}

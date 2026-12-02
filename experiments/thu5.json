@@ -1,0 +1,28 @@
+{
+  "note": "Từ thu4, thêm offline augmentation cho ảnh synthetic: đổi tông màu kiểu hist theo ảnh thật và dán thêm xe/người cỡ nhỏ.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "scale": 0.5,
+    "translate": 0.1,
+    "mosaic": 1.0
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "hist",
+    "paste_car": 3,
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

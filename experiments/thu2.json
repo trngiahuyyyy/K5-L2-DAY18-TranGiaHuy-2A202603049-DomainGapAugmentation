@@ -1,0 +1,14 @@
+{
+  "note": "Giảm xuống 100 ảnh synthetic ban ngày không mưa (night=0, rain=0) vì toàn bộ ảnh thật đều ban ngày khô ráo.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

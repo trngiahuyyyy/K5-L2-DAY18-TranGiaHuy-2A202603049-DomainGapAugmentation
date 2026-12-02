@@ -1,0 +1,21 @@
+{
+  "note": "Từ thu6, nâng imgsz lên 640 để phát hiện vật nhỏ ở xa tốt hơn, giảm freeze=0 để fine-tune toàn bộ backbone và train 1000 bước.",
+  "real": 3,
+  "synth": {
+    "count": 200,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "scale": 0.5,
+    "translate": 0.1,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 1000,
+  "imgsz": 640,
+  "freeze": 0
+}

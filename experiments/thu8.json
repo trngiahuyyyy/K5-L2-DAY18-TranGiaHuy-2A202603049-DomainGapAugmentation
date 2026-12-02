@@ -1,0 +1,22 @@
+{
+  "note": "Kết hợp bộ lọc synthetic sạch ban ngày không mưa (112 ảnh) với real=4, augmentation của thu4 và imgsz=640, freeze=0, 1200 bước.",
+  "real": 4,
+  "synth": {
+    "count": 112,
+    "night": 0,
+    "rain": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "scale": 0.5,
+    "translate": 0.1,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 1200,
+  "imgsz": 640,
+  "freeze": 0
+}

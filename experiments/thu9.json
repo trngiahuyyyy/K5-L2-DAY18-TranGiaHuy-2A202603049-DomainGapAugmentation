@@ -1,0 +1,22 @@
+{
+  "note": "Giống thu8 nhưng giữ freeze=10 để so sánh giữ nguyên đặc trưng backbone pretrained COCO với mở khóa toàn bộ backbone.",
+  "real": 4,
+  "synth": {
+    "count": 112,
+    "night": 0,
+    "rain": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "scale": 0.5,
+    "translate": 0.1,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 1200,
+  "imgsz": 640,
+  "freeze": 10
+}

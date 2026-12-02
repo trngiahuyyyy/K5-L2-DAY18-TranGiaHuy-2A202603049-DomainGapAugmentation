@@ -1,0 +1,88 @@
+{
+  "name": "thu9",
+  "seed": 0,
+  "config": {
+    "note": "Giống thu8 nhưng giữ freeze=10 để so sánh giữ nguyên đặc trưng backbone pretrained COCO với mở khóa toàn bộ backbone.",
+    "real": 4,
+    "synth": {
+      "count": 112,
+      "night": 0,
+      "rain": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.4,
+      "scale": 0.5,
+      "translate": 0.1,
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 1200,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 120,
+    "synth": 112,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 219,
+  "labels": "a72a07bda6db",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 16,
+        "fp": 5,
+        "ap50": 60.8,
+        "recall": 48.5,
+        "precision": 76.2
+      },
+      "car": {
+        "support": 103,
+        "tp": 61,
+        "fp": 8,
+        "ap50": 69.3,
+        "recall": 59.2,
+        "precision": 88.4
+      },
+      "all": {
+        "support": 136,
+        "tp": 77,
+        "fp": 13,
+        "ap50": 65.0,
+        "recall": 56.6,
+        "precision": 85.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 92.3,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 99.6,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 45,
+        "fp": 0,
+        "ap50": 99.8,
+        "recall": 93.8,
+        "precision": 100.0
+      }
+    }
+  }
+}
